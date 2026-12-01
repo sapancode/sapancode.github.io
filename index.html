@@ -1,20 +1,126 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SapanCode</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 16px 48px;
-line-height:1.55;color:#3b2a1f;background:#fbf3e4}h1{font-size:1.8em;margin-bottom:.2em}
-.game{display:flex;gap:16px;align-items:center;background:#fffaf0;border:2px solid #e8d6b8;
-border-radius:16px;padding:16px;margin-top:24px}.game img{width:88px;height:88px;border-radius:20px}
-a{color:#b5651d}small{color:#7a6552}</style>
-</head><body>
-<h1>SapanCode</h1>
-<p>A two-person family studio making calm, cozy mobile games.</p>
-<div class="game">
-  <img src="rootlight/icon.png" alt="Rootlight icon">
-  <div><strong>Rootlight</strong><br>
-  A cozy idle game about a glowing fungal network that brings a dead forest back to life.<br>
-  <small><a href="rootlight/privacy/">Privacy policy</a> · <a href="rootlight/terms/">Terms of use</a></small></div>
-</div>
-<p style="margin-top:32px">Contact: <a href="mailto:sapancode@gmail.com">sapancode@gmail.com</a></p>
-</body></html>
+<title>SapanCode – Calm, cozy mobile games</title>
+<meta name="description" content="SapanCode is a two-person family studio making calm, cozy mobile games. Home of Rootlight, a glowing-fungus idle game.">
+<link rel="canonical" href="https://sapancode.com/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/rootlight-icon.png">
+<meta name="theme-color" content="#fbf3e4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SapanCode – Calm, cozy mobile games">
+<meta property="og:description" content="A two-person family studio. Home of Rootlight, a cozy idle game about a glowing fungal network.">
+<meta property="og:image" content="https://sapancode.com/assets/banner.jpg">
+<meta property="og:url" content="https://sapancode.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="32" height="32"> SapanCode</a>
+  <nav>
+    <a href="#games"><span class="en">Games</span><span class="tr">Oyunlar</span></a>
+    <a href="#about"><span class="en">About</span><span class="tr">Hakkımızda</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="tr">İletişim</span></a>
+    <button id="lang" class="lang" aria-label="Change language"><span class="en">TR</span><span class="tr">EN</span></button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="en">Family studio · Made with care</span><span class="tr">Aile stüdyosu · Özenle yapıldı</span></p>
+      <h1><span class="en">Calm, cozy games<br>for small moments.</span><span class="tr">Küçük anlar için<br>sakin, sıcacık oyunlar.</span></h1>
+      <p class="lead"><span class="en">We are a two-person family studio making gentle mobile games: no timers yelling at you, no pressure, just something soft to come back to.</span><span class="tr">İki kişilik bir aile stüdyosuyuz. Sana bağıran sayaçlar ve baskı olmadan, dönüp dönüp keyifle açacağın yumuşacık mobil oyunlar yapıyoruz.</span></p>
+      <a class="btn" href="#games"><span class="en">Meet Rootlight</span><span class="tr">Rootlight ile tanış</span></a>
+    </div>
+    <div class="hero-art"><img src="assets/en/shot1.jpg" data-shot="1" alt="Rootlight gameplay" width="280" height="498"></div>
+  </section>
+
+  <section id="games" class="section">
+    <h2><span class="en">Our games</span><span class="tr">Oyunlarımız</span></h2>
+    <p class="sub"><span class="en">Tap a game to open it.</span><span class="tr">Açmak için bir oyuna dokun.</span></p>
+
+    <article class="game" id="rootlight">
+      <button class="game-head" aria-expanded="false" aria-controls="rootlight-body">
+        <img src="assets/rootlight-icon.png" alt="" width="88" height="88">
+        <span class="game-title">
+          <strong>Rootlight</strong>
+          <span class="en">A cozy idle game about a glowing fungal network that brings a dead forest back to life.</span>
+          <span class="tr">Parlayan bir mantar ağıyla ölü bir ormanı yeniden canlandıran sakin bir idle oyun.</span>
+        </span>
+        <span class="chev" aria-hidden="true"></span>
+      </button>
+
+      <div class="game-body" id="rootlight-body" hidden>
+        <div class="video" data-id="1HbZdhrm5Zw">
+          <button class="play" aria-label="Play trailer">
+            <img src="assets/banner.jpg" alt="" loading="lazy">
+            <span class="triangle"></span>
+            <span class="vlabel"><span class="en">Watch the trailer</span><span class="tr">Fragmanı izle</span></span>
+          </button>
+        </div>
+
+        <div class="cols">
+          <div>
+            <h3><span class="en">Deep under a silent, dead forest, a tiny spore wakes up.</span><span class="tr">Sessiz, ölü bir ormanın derinliklerinde minik bir spor uyanır.</span></h3>
+            <p><span class="en">Tap the soil, grow your roots, raise a crew of tiny decomposers and watch every tree you reach burst back into bloom. Play for a minute or an hour; your forest keeps growing while you rest.</span><span class="tr">Toprağa dokun, köklerini büyüt, minik ayrıştırıcılardan bir ekip kur ve ulaştığın her ağacın yeniden çiçek açmasını izle. Bir dakika da oyna bir saat de; sen dinlenirken orman büyümeye devam eder.</span></p>
+            <div class="badges">
+              <a class="store soon" aria-disabled="true"><span class="en">Google Play · coming soon</span><span class="tr">Google Play · çok yakında</span></a>
+            </div>
+            <p class="links"><a href="rootlight/privacy/"><span class="en">Privacy policy</span><span class="tr">Gizlilik politikası</span></a> · <a href="rootlight/terms/"><span class="en">Terms of use</span><span class="tr">Kullanım şartları</span></a></p>
+          </div>
+          <ul class="features">
+            <li><b>🌱</b><span class="en">Grow a living, glowing root network</span><span class="tr">Canlı, parlayan bir kök ağı büyüt</span></li>
+            <li><b>🌳</b><span class="en">Revive 8 hand-crafted forests with day, night, rain and seasons</span><span class="tr">Gece, gündüz, yağmur ve mevsimleriyle 8 ormanı canlandır</span></li>
+            <li><b>🍄</b><span class="en">Release spores and plant permanent perks in the Spore Garden</span><span class="tr">Sporlarını sal, Spor Bahçesi'ne kalıcı yetenekler dik</span></li>
+            <li><b>📖</b><span class="en">Fill the Field Guide with critters, trees and mushrooms</span><span class="tr">Doğa Rehberi'ni yaratıklar, ağaçlar ve mantarlarla doldur</span></li>
+            <li><b>☁️</b><span class="en">Offline progress, no energy limits, optional rewarded ads only</span><span class="tr">Çevrimdışı ilerleme, enerji sınırı yok, sadece isteğe bağlı ödüllü reklam</span></li>
+          </ul>
+        </div>
+
+        <div class="shots" aria-label="Screenshots">
+          <img data-shot="1" src="assets/en/shot1.jpg" alt="Screenshot 1" loading="lazy" width="280" height="498">
+          <img data-shot="2" src="assets/en/shot2.jpg" alt="Screenshot 2" loading="lazy" width="280" height="498">
+          <img data-shot="3" src="assets/en/shot3.jpg" alt="Screenshot 3" loading="lazy" width="280" height="498">
+          <img data-shot="4" src="assets/en/shot4.jpg" alt="Screenshot 4" loading="lazy" width="280" height="498">
+          <img data-shot="5" src="assets/en/shot5.jpg" alt="Screenshot 5" loading="lazy" width="280" height="498">
+        </div>
+      </div>
+    </article>
+
+    <div class="game ghost">
+      <div class="game-head static">
+        <span class="ghost-icon" aria-hidden="true">🌙</span>
+        <span class="game-title">
+          <strong><span class="en">Next game</span><span class="tr">Sıradaki oyun</span></strong>
+          <span class="en">Something new is quietly growing. Stay tuned.</span>
+          <span class="tr">Yeni bir şey sessizce büyüyor. Takipte kal.</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2><span class="en">About us</span><span class="tr">Hakkımızda</span></h2>
+    <p><span class="en">SapanCode is a tiny family studio. We believe games can be a quiet place: soft music, gentle pacing and respect for your time. Everything is designed, drawn and built by us.</span><span class="tr">SapanCode küçük bir aile stüdyosu. Oyunların sessiz bir köşe olabileceğine inanıyoruz: yumuşak müzik, sakin tempo ve zamanına saygı. Her şeyi kendimiz tasarlıyor, çiziyor ve yapıyoruz.</span></p>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2><span class="en">Say hello</span><span class="tr">Merhaba de</span></h2>
+    <p><span class="en">Feedback, ideas or press? We read every message.</span><span class="tr">Geri bildirim, fikir ya da basın talebi mi var? Her mesajı okuyoruz.</span></p>
+    <a class="btn" href="mailto:sapancode@gmail.com">sapancode@gmail.com</a>
+    <p class="social"><a href="https://www.youtube.com/@SapanCode" rel="noopener">YouTube</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="y">2026</span> SapanCode · <a href="rootlight/privacy/"><span class="en">Privacy</span><span class="tr">Gizlilik</span></a> · <a href="rootlight/terms/"><span class="en">Terms</span><span class="tr">Şartlar</span></a></p>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
