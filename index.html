@@ -6,8 +6,9 @@
 <title>SapanCode – Calm, cozy mobile games</title>
 <meta name="description" content="SapanCode is a two-person family studio making calm, cozy mobile games. Home of Rootlight, a glowing-fungus idle game.">
 <link rel="canonical" href="https://sapancode.com/">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/rootlight-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
 <meta name="theme-color" content="#fbf3e4">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SapanCode – Calm, cozy mobile games">
@@ -15,12 +16,12 @@
 <meta property="og:image" content="https://sapancode.com/assets/banner.jpg">
 <meta property="og:url" content="https://sapancode.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 
 <header class="nav">
-  <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="32" height="32"> SapanCode</a>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="36" height="36"> SapanCode</a>
   <nav>
     <a href="#games"><span class="en">Games</span><span class="tr">Oyunlar</span></a>
     <a href="#about"><span class="en">About</span><span class="tr">Hakkımızda</span></a>
@@ -31,20 +32,33 @@
 
 <main id="top">
   <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow"><span class="en">Family studio · Made with care</span><span class="tr">Aile stüdyosu · Özenle yapıldı</span></p>
+    <div class="hero-text reveal">
+      <p class="eyebrow"><a href="#rootlight" data-open="rootlight"><span class="en">Meet our newest game</span><span class="tr">En yeni oyunumuz ile tanış</span></a></p>
       <h1><span class="en">Calm, cozy games<br>for small moments.</span><span class="tr">Küçük anlar için<br>sakin, sıcacık oyunlar.</span></h1>
       <p class="lead"><span class="en">We are a two-person family studio making gentle mobile games: no timers yelling at you, no pressure, just something soft to come back to.</span><span class="tr">İki kişilik bir aile stüdyosuyuz. Sana bağıran sayaçlar ve baskı olmadan, dönüp dönüp keyifle açacağın yumuşacık mobil oyunlar yapıyoruz.</span></p>
-      <a class="btn" href="#games"><span class="en">Meet Rootlight</span><span class="tr">Rootlight ile tanış</span></a>
+      <div class="cta">
+        <a class="btn" href="#rootlight" data-open="rootlight"><span class="en">Meet Rootlight</span><span class="tr">Rootlight ile tanış</span></a>
+        <a class="ghost-btn" href="#critters"><span class="en">Say hi to the critters</span><span class="tr">Minik dostlarla tanış</span></a>
+      </div>
     </div>
-    <div class="hero-art"><img src="assets/en/shot1.jpg" data-shot="1" alt="Rootlight gameplay" width="280" height="498"></div>
+    <div class="stage reveal">
+      <div class="screen">
+        <video data-loop autoplay muted loop playsinline preload="metadata" poster="assets/en/loop.jpg" aria-label="Rootlight gameplay">
+          <source src="assets/en/loop.mp4" type="video/mp4">
+        </video>
+      </div>
+      <button class="peek p-hedgehog" data-critter="hedgehog"><img src="assets/critters/hedgehog.webp" alt=""></button>
+      <button class="peek p-moth" data-critter="lamp_moth"><img src="assets/critters/lamp_moth.webp" alt=""></button>
+      <button class="peek p-snail" data-critter="dew_snail"><img src="assets/critters/dew_snail.webp" alt=""></button>
+      <button class="peek p-toad" data-critter="lost_toad"><img src="assets/critters/lost_toad.webp" alt=""></button>
+    </div>
   </section>
 
   <section id="games" class="section">
-    <h2><span class="en">Our games</span><span class="tr">Oyunlarımız</span></h2>
-    <p class="sub"><span class="en">Tap a game to open it.</span><span class="tr">Açmak için bir oyuna dokun.</span></p>
+    <h2 class="reveal"><span class="perch"><span class="en">Our games</span><span class="tr">Oyunlarımız</span><button class="hide-critter hc-game" data-critter="ladybirds" aria-label="?"><img src="assets/critters/ladybirds.webp" alt=""></button></span></h2>
+    <p class="sub reveal"><span class="en">Tap a game to open it.</span><span class="tr">Açmak için bir oyuna dokun.</span></p>
 
-    <article class="game" id="rootlight">
+    <article class="game reveal" id="rootlight">
       <button class="game-head" aria-expanded="false" aria-controls="rootlight-body">
         <img src="assets/rootlight-icon.png" alt="" width="88" height="88">
         <span class="game-title">
@@ -92,7 +106,7 @@
       </div>
     </article>
 
-    <div class="game ghost">
+    <div class="game ghost reveal">
       <div class="game-head static">
         <span class="ghost-icon" aria-hidden="true">🌙</span>
         <span class="game-title">
@@ -104,23 +118,37 @@
     </div>
   </section>
 
-  <section id="about" class="section about">
-    <h2><span class="en">About us</span><span class="tr">Hakkımızda</span></h2>
+  <section id="critters" class="section critters">
+    <h2 class="reveal"><span class="en">Tiny friends of the forest</span><span class="tr">Ormanın minik dostları</span></h2>
+    <p class="sub reveal"><span class="en">48 critters and rare visitors live in Rootlight. Tap one to meet it.</span><span class="tr">Rootlight'ta 48 minik hayvan ve nadir ziyaretçi yaşıyor. Tanışmak için birine dokun.</span></p>
+  </section>
+  <div class="meadow">
+    <div class="track" id="meadow"></div>
+    <div class="ground" aria-hidden="true"></div>
+  </div>
+
+  <section id="about" class="section about reveal">
+    <h2 class="perch"><span class="en">About us</span><span class="tr">Hakkımızda</span><button class="hide-critter hc-about" data-critter="frost_moths" aria-label="?"><img src="assets/critters/frost_moths.webp" alt=""></button></h2>
     <p><span class="en">SapanCode is a tiny family studio. We believe games can be a quiet place: soft music, gentle pacing and respect for your time. Everything is designed, drawn and built by us.</span><span class="tr">SapanCode küçük bir aile stüdyosu. Oyunların sessiz bir köşe olabileceğine inanıyoruz: yumuşak müzik, sakin tempo ve zamanına saygı. Her şeyi kendimiz tasarlıyor, çiziyor ve yapıyoruz.</span></p>
   </section>
 
-  <section id="contact" class="section contact">
+  <section id="contact" class="section contact reveal">
     <h2><span class="en">Say hello</span><span class="tr">Merhaba de</span></h2>
     <p><span class="en">Feedback, ideas or press? We read every message.</span><span class="tr">Geri bildirim, fikir ya da basın talebi mi var? Her mesajı okuyoruz.</span></p>
-    <a class="btn" href="mailto:sapancode@gmail.com">sapancode@gmail.com</a>
+    <span class="perch"><a class="btn" href="mailto:support@sapancode.com">support@sapancode.com</a><button class="hide-critter hc-contact" data-critter="snow_vole" aria-label="?"><img src="assets/critters/snow_vole.webp" alt=""></button></span>
     <p class="social"><a href="https://www.youtube.com/@SapanCode" rel="noopener">YouTube</a></p>
   </section>
 </main>
 
 <footer>
+  <button class="hide-critter hc-foot" data-critter="earthworms" aria-label="?"><img src="assets/critters/earthworms.webp" alt=""></button>
+  <div class="walker" aria-hidden="true"><img src="assets/critters/hedgehog.webp" alt=""></div>
   <p>© <span id="y">2026</span> SapanCode · <a href="rootlight/privacy/"><span class="en">Privacy</span><span class="tr">Gizlilik</span></a> · <a href="rootlight/terms/"><span class="en">Terms</span><span class="tr">Şartlar</span></a></p>
 </footer>
 
-<script src="assets/main.js"></script>
+<canvas id="spores" aria-hidden="true"></canvas>
+<div id="found" class="found" hidden></div>
+<script src="assets/critters.js?v=9"></script>
+<script src="assets/main.js?v=9"></script>
 </body>
 </html>
